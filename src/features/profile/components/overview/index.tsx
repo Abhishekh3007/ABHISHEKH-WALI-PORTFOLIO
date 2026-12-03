@@ -15,16 +15,20 @@ import {
 import { JobItem } from "./job-item";
 
 export function Overview() {
+  const currentJob = USER.jobs[0];
+
   return (
     <Panel>
       <h2 className="sr-only">Overview</h2>
 
       <PanelContent className="space-y-2.5">
-        <JobItem
-          title={USER.jobs[0].title}
-          company={USER.jobs[0].company}
-          website={USER.jobs[0].website}
-        />
+        {currentJob && (
+          <JobItem
+            title={currentJob.title}
+            company={currentJob.company}
+            website={currentJob.website}
+          />
+        )}
 
         <div className="grid gap-x-12 gap-y-2.5 sm:grid-cols-2">
           <IntroItem>

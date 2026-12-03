@@ -17,7 +17,7 @@ export const AWARDS: Award[] = [
     date: "2026-4",
     grade: "Professional",
     description:
-      "- Mentoring 120+ engineering students in full-stack development at Dlithe Consultancy Services\n- Guiding students through real-world project building and industry best practices\n- Conducting technical workshops on modern web development and deployment strategies",
+      "- Mentored 120+ engineering students in full-stack development at Dlithe Consultancy Services\n- Guided students through real-world project building and industry best practices\n- Conducted technical workshops on modern web development and deployment strategies",
   },
   {
     id: "api-latency-reduction",

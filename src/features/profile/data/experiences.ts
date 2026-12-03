@@ -12,14 +12,15 @@ export const EXPERIENCES: Experience[] = [
         title: "Software Engineer & Mentor",
         employmentPeriod: {
           start: "04.2026",
+          end: "10.2026",
         },
         employmentType: "Full-time",
         icon: "code",
-        description: `- Mentoring **120+ engineering students** in full-stack development, guiding them through real-world project building and industry best practices.
-- Leading **R&D initiatives** to explore and integrate emerging technologies into internal tooling and training programs.
-- Building **automation solutions** to streamline internal workflows and improve operational efficiency.
-- Engineering **scalable systems** using React.js, Node.js, PostgreSQL, and cloud services.
-- Conducting **technical workshops** on modern web development, API design, and deployment strategies.`,
+        description: `- Mentored **120+ engineering students** in full-stack development, guiding them through real-world project building and industry best practices.
+- Led **R&D initiatives** to explore and integrate emerging technologies into internal tooling and training programs.
+- Built **automation solutions** to streamline internal workflows and improve operational efficiency.
+- Engineered **scalable systems** using React.js, Node.js, PostgreSQL, and cloud services.
+- Conducted **technical workshops** on modern web development, API design, and deployment strategies.`,
         skills: [
           "React.js",
           "Node.js",
@@ -33,7 +34,7 @@ export const EXPERIENCES: Experience[] = [
         isExpanded: true,
       },
     ],
-    isCurrentEmployer: true,
+    isCurrentEmployer: false,
     theme: true,
   },
   {

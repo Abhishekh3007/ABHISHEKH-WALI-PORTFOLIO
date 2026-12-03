@@ -4,451 +4,44 @@ This file maintains an up-to-date list of project files and structure.
 
 ## File Structure
 
+- 📁 `.freebuff/`
+  - 📁 `.freebuff\sponsored-runtime/`
+    - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c/`
+      - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home/`
+        - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData/`
+          - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local/`
+            - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\Microsoft/`
+              - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\Microsoft\Windows/`
+                - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\Microsoft\Windows\PowerShell/`
+                  - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\Microsoft\Windows\PowerShell\StartupProfileData-NonInteractive` (Unknown)
+            - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node/`
+              - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack/`
+                - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1/`
+                  - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm/`
+                    - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0/`
+                      - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\bin/`
+                        - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\bin\pnpm.cjs` (Unknown)
+                        - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\bin\pnpx.cjs` (Unknown)
+                      - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\.corepack` (Unknown)
+                      - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\LICENSE` (Unknown)
+                      - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\package.json` (JSON)
+                      - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Local\node\corepack\v1\pnpm\10.25.0\README.md` (Markdown)
+          - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\home\AppData\Roaming/`
+      - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp/`
+        - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\apyhub-check/`
+          - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\apyhub-check\check.mjs` (Unknown)
+          - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\apyhub-check\hooks.mjs` (Unknown)
+          - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\apyhub-check\next-server-shim.mjs` (Unknown)
+        - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\node-compile-cache/`
+          - 📁 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\node-compile-cache\v24.21.0-x64-964aae3f/`
+            - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\node-compile-cache\v24.21.0-x64-964aae3f\013543ef` (Unknown)
+            - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\node-compile-cache\v24.21.0-x64-964aae3f\d5168402` (Unknown)
+            - 📄 `.freebuff\sponsored-runtime\f86d4f60-4f3f-4dbb-802b-45899070975c\tmp\node-compile-cache\v24.21.0-x64-964aae3f\fa9cd7a7` (Unknown)
+    - 📄 `.freebuff\sponsored-runtime\.gitignore` (Unknown)
+  - 📄 `.freebuff\.gitignore` (Unknown)
+  - 📄 `.freebuff\project-id` (Unknown)
 - 📁 `.husky/`
-  - 📁 `.husky\_/`
-    - 📄 `.husky\_\.gitignore` (Unknown)
-    - 📄 `.husky\_\applypatch-msg` (Unknown)
-    - 📄 `.husky\_\commit-msg` (Unknown)
-    - 📄 `.husky\_\h` (Unknown)
-    - 📄 `.husky\_\husky.sh` (Unknown)
-    - 📄 `.husky\_\post-applypatch` (Unknown)
-    - 📄 `.husky\_\post-checkout` (Unknown)
-    - 📄 `.husky\_\post-commit` (Unknown)
-    - 📄 `.husky\_\post-merge` (Unknown)
-    - 📄 `.husky\_\post-rewrite` (Unknown)
-    - 📄 `.husky\_\pre-applypatch` (Unknown)
-    - 📄 `.husky\_\pre-auto-gc` (Unknown)
-    - 📄 `.husky\_\pre-commit` (Unknown)
-    - 📄 `.husky\_\pre-merge-commit` (Unknown)
-    - 📄 `.husky\_\pre-push` (Unknown)
-    - 📄 `.husky\_\pre-rebase` (Unknown)
-    - 📄 `.husky\_\prepare-commit-msg` (Unknown)
   - 📄 `.husky\pre-commit` (Unknown)
-- 📁 `.next/`
-  - 📁 `.next\dev/`
-    - 📁 `.next\dev\build/`
-      - 📁 `.next\dev\build\chunks/`
-        - 📄 `.next\dev\build\chunks\[root-of-the-server]__51225daf._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\build\chunks\[root-of-the-server]__51225daf._.js.map` (Unknown)
-        - 📄 `.next\dev\build\chunks\[root-of-the-server]__974941ed._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\build\chunks\[root-of-the-server]__974941ed._.js.map` (Unknown)
-        - 📄 `.next\dev\build\chunks\[turbopack-node]_transforms_postcss_ts_72275c55._.js` (JavaScript)
-          - *Exports:* `module.exports`
-        - 📄 `.next\dev\build\chunks\[turbopack-node]_transforms_postcss_ts_72275c55._.js.map` (Unknown)
-        - 📄 `.next\dev\build\chunks\[turbopack]_runtime.js` (JavaScript)
-          - *Imports:* `path`, `fs`, `stream`, `url`
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\build\chunks\[turbopack]_runtime.js.map` (Unknown)
-        - 📄 `.next\dev\build\chunks\node_modules__pnpm_56ec7204._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\build\chunks\node_modules__pnpm_56ec7204._.js.map` (Unknown)
-      - 📄 `.next\dev\build\package.json` (JSON)
-      - 📄 `.next\dev\build\postcss.js` (JavaScript)
-        - *Exports:* `module.exports`
-      - 📄 `.next\dev\build\postcss.js.map` (Unknown)
-    - 📁 `.next\dev\cache/`
-      - 📁 `.next\dev\cache\fetch-cache/`
-        - 📄 `.next\dev\cache\fetch-cache\d9613dc55dd20486fc462deb3250e7e54664ca37afe3881c30c6ddaf5343e20c` (Unknown)
-      - 📄 `.next\dev\cache\.rscinfo` (Unknown)
-      - 📄 `.next\dev\cache\next-devtools-config.json` (JSON)
-    - 📁 `.next\dev\logs/`
-    - 📁 `.next\dev\server/`
-      - 📁 `.next\dev\server\app/`
-        - 📁 `.next\dev\server\app\_not-found/`
-          - 📁 `.next\dev\server\app\_not-found\page/`
-            - 📄 `.next\dev\server\app\_not-found\page\app-paths-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\_not-found\page\build-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\_not-found\page\next-font-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\_not-found\page\react-loadable-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\_not-found\page\server-reference-manifest.json` (JSON)
-          - 📄 `.next\dev\server\app\_not-found\page_client-reference-manifest.js` (JavaScript)
-          - 📄 `.next\dev\server\app\_not-found\page.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\app\_not-found\page.js.map` (Unknown)
-        - 📁 `.next\dev\server\app\(app)/`
-          - 📁 `.next\dev\server\app\(app)\(root)/`
-            - 📁 `.next\dev\server\app\(app)\(root)\page/`
-              - 📄 `.next\dev\server\app\(app)\(root)\page\app-paths-manifest.json` (JSON)
-              - 📄 `.next\dev\server\app\(app)\(root)\page\build-manifest.json` (JSON)
-              - 📄 `.next\dev\server\app\(app)\(root)\page\next-font-manifest.json` (JSON)
-              - 📄 `.next\dev\server\app\(app)\(root)\page\react-loadable-manifest.json` (JSON)
-              - 📄 `.next\dev\server\app\(app)\(root)\page\server-reference-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\(app)\(root)\page_client-reference-manifest.js` (JavaScript)
-            - 📄 `.next\dev\server\app\(app)\(root)\page.js` (JavaScript)
-              - *Exports:* `module.exports`
-            - 📄 `.next\dev\server\app\(app)\(root)\page.js.map` (Unknown)
-        - 📁 `.next\dev\server\app\manifest.webmanifest/`
-          - 📁 `.next\dev\server\app\manifest.webmanifest\route/`
-            - 📄 `.next\dev\server\app\manifest.webmanifest\route\app-paths-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\manifest.webmanifest\route\build-manifest.json` (JSON)
-            - 📄 `.next\dev\server\app\manifest.webmanifest\route\server-reference-manifest.json` (JSON)
-          - 📄 `.next\dev\server\app\manifest.webmanifest\route_client-reference-manifest.js` (JavaScript)
-          - 📄 `.next\dev\server\app\manifest.webmanifest\route.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\app\manifest.webmanifest\route.js.map` (Unknown)
-      - 📁 `.next\dev\server\chunks/`
-        - 📁 `.next\dev\server\chunks\ssr/`
-          - 📄 `.next\dev\server\chunks\ssr\_next-internal_server_app__not-found_page_actions_554ec2bf.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\_next-internal_server_app__not-found_page_actions_554ec2bf.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\_next-internal_server_app_(app)_(root)_page_actions_4b192ea6.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\_next-internal_server_app_(app)_(root)_page_actions_4b192ea6.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[externals]_next_dist_shared_lib_no-fallback-error_external_59b92b38.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[externals]_next_dist_shared_lib_no-fallback-error_external_59b92b38.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__0dd3794a._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__0dd3794a._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__1aaf5479._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__1aaf5479._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__25cd0d32._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__25cd0d32._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__7f148858._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__7f148858._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__a4763a13._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__a4763a13._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__ad23905c._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__ad23905c._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__c41835b5._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__c41835b5._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__e6a4d965._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__e6a4d965._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__f0ceb24a._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[root-of-the-server]__f0ceb24a._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\[turbopack]_runtime.js` (JavaScript)
-            - *Imports:* `path`, `fs`, `stream`, `url`
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\[turbopack]_runtime.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\0894d_tailwind-merge_dist_bundle-mjs_mjs_f8727a1d._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\0894d_tailwind-merge_dist_bundle-mjs_mjs_f8727a1d._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\0eb26_parse5_dist_661a3f1e._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\0eb26_parse5_dist_661a3f1e._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_22489fea._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-            - *Routes Provided:* `GET /_next/image`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_22489fea._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_3d09291b._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_3d09291b._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_401b8280._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-            - *Routes Provided:* `GET /`, `GET /`, `GET /_next/image`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_401b8280._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_44605883._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_44605883._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_71cfed1f._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_71cfed1f._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_536cf995._.js` (JavaScript)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_536cf995._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_9ea1c2bd._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-            - *Routes Provided:* `GET /`, `GET /`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_9ea1c2bd._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_a924bf9d._.js` (JavaScript)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_a924bf9d._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_builtin_global-error_a2634d79.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_builtin_global-error_a2634d79.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_builtin_unauthorized_5530e7d2.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_builtin_unauthorized_5530e7d2.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_d6d75ecd._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_client_components_d6d75ecd._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_f23b0878._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_f23b0878._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_fe71d182._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\13c97_next_dist_fe71d182._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\8805a_motion_dist_es_1448f352._.js` (JavaScript)
-          - 📄 `.next\dev\server\chunks\ssr\8805a_motion_dist_es_1448f352._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\b5ecd_micromark-core-commonmark_dev_lib_74880afd._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\b5ecd_micromark-core-commonmark_dev_lib_74880afd._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_1687afe7._.js` (JavaScript)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_1687afe7._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_369d13fe._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_369d13fe._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_3dc88cb8._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_3dc88cb8._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_3f8ec237._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_3f8ec237._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_49d52c59._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_49d52c59._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_7904ce8e._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_7904ce8e._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_8424e29f._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_8424e29f._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_de870305._.js` (JavaScript)
-            - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_de870305._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_f6c028d4._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\node_modules__pnpm_f6c028d4._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_81fff62a._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_81fff62a._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_cc1e003c._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_cc1e003c._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_ce1e686e._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_ce1e686e._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_7a94fee2._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_7a94fee2._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_7dce95a8._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_7dce95a8._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_a39af33c._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_brand-context-menu_tsx_a39af33c._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_command-menu_tsx_e5211ed5._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_command-menu_tsx_e5211ed5._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_db6a9f87._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_db6a9f87._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_mobile-nav_tsx_5c3ee51a._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_mobile-nav_tsx_5c3ee51a._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_components_scroll-top_tsx_8bdfe2e0._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_components_scroll-top_tsx_8bdfe2e0._.js.map` (Unknown)
-          - 📄 `.next\dev\server\chunks\ssr\src_dd7f9dad._.js` (JavaScript)
-            - *Exports:* `module.exports`
-          - 📄 `.next\dev\server\chunks\ssr\src_dd7f9dad._.js.map` (Unknown)
-        - 📄 `.next\dev\server\chunks\_next-internal_server_app_manifest_webmanifest_route_actions_1bff3fca.js` (JavaScript)
-          - *Exports:* `module.exports`
-        - 📄 `.next\dev\server\chunks\_next-internal_server_app_manifest_webmanifest_route_actions_1bff3fca.js.map` (Unknown)
-        - 📄 `.next\dev\server\chunks\[root-of-the-server]__abbd4031._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\server\chunks\[root-of-the-server]__abbd4031._.js.map` (Unknown)
-        - 📄 `.next\dev\server\chunks\[turbopack]_runtime.js` (JavaScript)
-          - *Imports:* `path`, `fs`, `stream`, `url`
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\server\chunks\[turbopack]_runtime.js.map` (Unknown)
-        - 📄 `.next\dev\server\chunks\13c97_next_c1b3f599._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - *Routes Provided:* `GET /`, `GET /`
-        - 📄 `.next\dev\server\chunks\13c97_next_c1b3f599._.js.map` (Unknown)
-      - 📁 `.next\dev\server\pages/`
-        - 📁 `.next\dev\server\pages\_app/`
-          - 📄 `.next\dev\server\pages\_app\build-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_app\client-build-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_app\next-font-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_app\pages-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_app\react-loadable-manifest.json` (JSON)
-        - 📁 `.next\dev\server\pages\_document/`
-          - 📄 `.next\dev\server\pages\_document\next-font-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_document\pages-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_document\react-loadable-manifest.json` (JSON)
-        - 📁 `.next\dev\server\pages\_error/`
-          - 📄 `.next\dev\server\pages\_error\build-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_error\client-build-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_error\next-font-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_error\pages-manifest.json` (JSON)
-          - 📄 `.next\dev\server\pages\_error\react-loadable-manifest.json` (JSON)
-        - 📄 `.next\dev\server\pages\_app.js` (JavaScript)
-          - *Exports:* `module.exports`
-          - *Routes Provided:* `GET /_app`
-        - 📄 `.next\dev\server\pages\_app.js.map` (Unknown)
-        - 📄 `.next\dev\server\pages\_document.js` (JavaScript)
-          - *Exports:* `module.exports`
-          - *Routes Provided:* `GET /_document`
-        - 📄 `.next\dev\server\pages\_document.js.map` (Unknown)
-        - 📄 `.next\dev\server\pages\_error.js` (JavaScript)
-          - *Exports:* `module.exports`
-          - *Routes Provided:* `GET /_error`
-        - 📄 `.next\dev\server\pages\_error.js.map` (Unknown)
-      - 📄 `.next\dev\server\app-paths-manifest.json` (JSON)
-      - 📄 `.next\dev\server\interception-route-rewrite-manifest.js` (JavaScript)
-      - 📄 `.next\dev\server\middleware-build-manifest.js` (JavaScript)
-      - 📄 `.next\dev\server\middleware-manifest.json` (JSON)
-      - 📄 `.next\dev\server\next-font-manifest.js` (JavaScript)
-      - 📄 `.next\dev\server\next-font-manifest.json` (JSON)
-      - 📄 `.next\dev\server\pages-manifest.json` (JSON)
-      - 📄 `.next\dev\server\server-reference-manifest.js` (JavaScript)
-      - 📄 `.next\dev\server\server-reference-manifest.json` (JSON)
-    - 📁 `.next\dev\static/`
-      - 📁 `.next\dev\static\chunks/`
-        - 📁 `.next\dev\static\chunks\pages/`
-          - 📄 `.next\dev\static\chunks\pages\_app.js` (JavaScript)
-            - *Routes Provided:* `GET /_app`
-          - 📄 `.next\dev\static\chunks\pages\_error.js` (JavaScript)
-            - *Routes Provided:* `GET /_error`
-        - 📄 `.next\dev\static\chunks\_03f65e42._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\_a0ff3932._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[next]_entry_page-loader_ts_6eeac832._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[next]_entry_page-loader_ts_6eeac832._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[next]_entry_page-loader_ts_cd766270._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[next]_entry_page-loader_ts_cd766270._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[next]_internal_font_google_ibm_plex_sans_2fc5a022_module_css_bad6b30c._.single.css` (CSS)
-        - 📄 `.next\dev\static\chunks\[next]_internal_font_google_ibm_plex_sans_2fc5a022_module_css_bad6b30c._.single.css.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__092393de._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__092393de._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__44084211._.css` (CSS)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__44084211._.css.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__45f039c3._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[root-of-the-server]__45f039c3._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[turbopack]_browser_dev_hmr-client_hmr-client_ts_237f5b93._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[turbopack]_browser_dev_hmr-client_hmr-client_ts_bb02c02d._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[turbopack]_browser_dev_hmr-client_hmr-client_ts_bb02c02d._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\[turbopack]_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\[turbopack]_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\01e4c_react-dom_c6220206._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`
-          - *Routes Provided:* `GET clipPath`
-        - 📄 `.next\dev\static\chunks\01e4c_react-dom_c6220206._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\0894d_tailwind-merge_dist_bundle-mjs_mjs_705de4d7._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\0894d_tailwind-merge_dist_bundle-mjs_mjs_705de4d7._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_app_bf774024.js` (JavaScript)
-          - *Exports:* `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_app_bf774024.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_b684f117._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_b684f117._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_d230c12c._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_d230c12c._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_28814d63._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_28814d63._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_59e173b1._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_59e173b1._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_build_polyfills_polyfill-nomodule.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_client_0110039d._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - *Routes Provided:* `GET /_next/webpack-hmr`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_client_0110039d._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_client_6f08eec9._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_client_6f08eec9._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_client_components_builtin_global-error_25a8c8c3.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_7fb501e1._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_7fb501e1._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_e1cfae26._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-          - *Routes Consumed:* `/__nextjs_original-stack-frames`, `/__nextjs_devtools_config`, `/__nextjs_server_status`, `/__nextjs_server_status`, `/__nextjs_disable_dev_indicator`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_e1cfae26._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_next-devtools_index_7e181329.js` (JavaScript)
-          - *Routes Consumed:* `/__nextjs_original-stack-frames`, `/__nextjs_devtools_config`, `/__nextjs_server_status`, `/__nextjs_server_status`, `/__nextjs_disable_dev_indicator`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_next-devtools_index_7e181329.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_react-dom_6c91e432._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`
-          - *Routes Provided:* `GET clipPath`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_react-dom_6c91e432._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_react-server-dom-turbopack_07a96b7c._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_compiled_react-server-dom-turbopack_07a96b7c._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_e745488d._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_e745488d._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_e8538490._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_e8538490._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_feed45bb._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_feed45bb._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_shared_lib_8d1311eb._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`
-          - *Routes Provided:* `GET /_next/image`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_shared_lib_8d1311eb._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_shared_lib_fad8899b._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-          - *Routes Provided:* `GET /_next/image`
-        - 📄 `.next\dev\static\chunks\13c97_next_dist_shared_lib_fad8899b._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\13c97_next_error_dbf3d9b0.js` (JavaScript)
-          - *Exports:* `module.exports`
-        - 📄 `.next\dev\static\chunks\13c97_next_error_dbf3d9b0.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\69652_@swc_helpers_cjs_679851cc._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\69652_@swc_helpers_cjs_679851cc._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\8805a_motion_dist_es_551493e8._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\8805a_motion_dist_es_551493e8._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\d9675_geist_dist_geistmono_157ca88a_module_css_bad6b30c._.single.css` (CSS)
-        - 📄 `.next\dev\static\chunks\d9675_geist_dist_geistmono_157ca88a_module_css_bad6b30c._.single.css.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_749909ab._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_749909ab._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_7d6717e5._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_7d6717e5._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_80b42112._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_80b42112._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_a1ac3f76._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\node_modules__pnpm_a1ac3f76._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\pages__app_2da965e7._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\pages__app_8d479c1f._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\pages__error_2da965e7._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\pages__error_b1e4ccf0._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\src_315c0ee7._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_315c0ee7._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\src_aefda9fc._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_aefda9fc._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\src_app_(app)_(root)_page_tsx_02125448._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_app_(app)_layout_tsx_f562caf4._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_app_layout_tsx_25a8c8c3._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_app_not-found_tsx_d87a3a68._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_app_not-found_tsx_f562caf4._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_ec6005e3._.js` (JavaScript)
-        - 📄 `.next\dev\static\chunks\src_ec6005e3._.js.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\src_styles_globals_css_bad6b30c._.single.css` (CSS)
-        - 📄 `.next\dev\static\chunks\src_styles_globals_css_bad6b30c._.single.css.map` (Unknown)
-        - 📄 `.next\dev\static\chunks\turbopack-_03f65e42._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\turbopack-pages__app_8d479c1f._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-        - 📄 `.next\dev\static\chunks\turbopack-pages__error_b1e4ccf0._.js` (JavaScript)
-          - *Exports:* `module.exports`, `module.exports`, `module.exports`
-      - 📁 `.next\dev\static\development/`
-        - 📄 `.next\dev\static\development\_buildManifest.js` (JavaScript)
-        - 📄 `.next\dev\static\development\_clientMiddlewareManifest.json` (JSON)
-        - 📄 `.next\dev\static\development\_ssgManifest.js` (JavaScript)
-      - 📁 `.next\dev\static\media/`
-        - 📄 `.next\dev\static\media\03fc1b4a8d284b5e-s.p.af4fcd24.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\1bcd0e671759a44c-s.a3ed597e.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\57215795b8570f5c-s.0f2c7ba8.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\7fea77d1d19108bf-s.c949a514.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\90c51ce8fb754fe8-s.323431dc.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\e15f58668ad64cb8-s.319fa961.woff2` (Unknown)
-        - 📄 `.next\dev\static\media\GeistMono_Variable.p.73882635.woff2` (Unknown)
-    - 📁 `.next\dev\types/`
-      - 📄 `.next\dev\types\cache-life.d.ts` (TypeScript)
-        - *Imports:* `next/dist/server/use-cache/cache-tag`
-        - *Exports:* `* from next/dist/server/web/spec-extension/unstable-cache`, `* from next/dist/server/web/spec-extension/revalidate`, `* from next/dist/server/web/spec-extension/unstable-no-store`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheLife`, `cacheTag`
-      - 📄 `.next\dev\types\routes.d.ts` (TypeScript)
-        - *Exports:* `AppRoutes`, `PageRoutes`, `LayoutRoutes`, `RedirectRoutes`, `RewriteRoutes`, `ParamMap`, `AppRouteHandlerRoutes`
-      - 📄 `.next\dev\types\validator.ts` (TypeScript)
-        - *Imports:* `./routes.js`, `next/types.js`, `next/server.js`
-    - 📄 `.next\dev\build-manifest.json` (JSON)
-    - 📄 `.next\dev\fallback-build-manifest.json` (JSON)
-    - 📄 `.next\dev\package.json` (JSON)
-    - 📄 `.next\dev\prerender-manifest.json` (JSON)
-    - 📄 `.next\dev\routes-manifest.json` (JSON)
-    - 📄 `.next\dev\trace` (Unknown)
 - 📁 `.vscode/`
   - 📄 `.vscode\mcp.json` (JSON)
   - 📄 `.vscode\project-structure.md` (Markdown)
@@ -471,11 +64,16 @@ This file maintains an up-to-date list of project files and structure.
     - 📁 `src\app\(app)/`
       - 📁 `src\app\(app)\(root)/`
         - 📄 `src\app\(app)\(root)\page.tsx` (React TypeScript)
-          - *Imports:* `dayjs`, `schema-dts`, `@/features/profile/components/about`, `@/features/profile/components/awards`, `@/features/profile/components/brand`, `@/features/profile/components/experiences`, `@/features/profile/components/github-contributions`, `@/features/profile/components/overview`, `@/features/profile/components/profile-cover`, `@/features/profile/components/profile-header`, `@/features/profile/components/projects`, `@/features/profile/components/social-links`, `@/features/profile/components/teck-stack`, `@/features/profile/data/user`, `@/lib/utils`
+          - *Imports:* `dayjs`, `schema-dts`, `@/features/profile/components/about`, `@/features/profile/components/awards`, `@/features/profile/components/beyond-code`, `@/features/profile/components/brand`, `@/features/profile/components/experiences`, `@/features/profile/components/github-contributions`, `@/features/profile/components/overview`, `@/features/profile/components/profile-cover`, `@/features/profile/components/profile-header`, `@/features/profile/components/projects`, `@/features/profile/components/social-links`, `@/features/profile/components/teck-stack`, `@/features/profile/data/user`, `@/lib/utils`
           - *Exports:* `Page`
       - 📄 `src\app\(app)\layout.tsx` (React TypeScript)
         - *Imports:* `next/dynamic`, `@/components/site-footer`, `@/components/site-header`
         - *Exports:* `AppLayout`
+    - 📁 `src\app\api/`
+      - 📁 `src\app\api\extract-pdf-text/`
+        - 📄 `src\app\api\extract-pdf-text\route.ts` (TypeScript)
+          - *Imports:* `next/server`, `@/lib/apyhub-pdf`
+          - *Exports:* `POST`
     - 📁 `src\app\og/`
       - 📁 `src\app\og\domain/`
         - 📄 `src\app\og\domain\route.tsx` (React TypeScript)
@@ -700,6 +298,10 @@ This file maintains an up-to-date list of project files and structure.
           - 📄 `src\features\profile\components\awards\index.tsx` (React TypeScript)
             - *Imports:* `dayjs`, `@/components/collapsible-list`, `../../data/awards`, `../panel`, `./award-item`
             - *Exports:* `Awards`
+        - 📁 `src\features\profile\components\beyond-code/`
+          - 📄 `src\features\profile\components\beyond-code\index.tsx` (React TypeScript)
+            - *Imports:* `lucide-react`, `../panel`
+            - *Exports:* `BeyondCode`
         - 📁 `src\features\profile\components\certifications/`
           - 📄 `src\features\profile\components\certifications\certification-item.tsx` (React TypeScript)
             - *Imports:* `dayjs`, `lucide-react`, `next/image`, `react`, `@/components/icons`, `@/components/ui/separator`, `@/lib/utils`, `../../types/certifications`
@@ -845,6 +447,8 @@ This file maintains an up-to-date list of project files and structure.
       - *Imports:* `react`
       - *Exports:* `useSound`
   - 📁 `src\lib/`
+    - 📄 `src\lib\apyhub-pdf.ts` (TypeScript)
+      - *Exports:* `ApyhubExtractError`, `getPdfUploadIssue`, `extractPdfText`
     - 📄 `src\lib\fonts.ts` (TypeScript)
       - *Imports:* `geist/font/mono`, `next/font/google`
     - 📄 `src\lib\libphonenumber.ts` (TypeScript)
@@ -985,6 +589,7 @@ This file maintains an up-to-date list of project files and structure.
       - *Exports:* `decodeEmail`, `decodePhoneNumber`, `formatPhoneNumber`
     - 📄 `src\utils\url.ts` (TypeScript)
       - *Exports:* `urlToName`, `addQueryParams`
+- 📄 `.env.example` (Unknown)
 - 📄 `.gitignore` (Unknown)
 - 📄 `.lintstagedrc.mjs` (Unknown)
 - 📄 `.npmrc` (Unknown)
@@ -997,8 +602,6 @@ This file maintains an up-to-date list of project files and structure.
 - 📄 `DEVELOPMENT.md` (Markdown)
 - 📄 `eslint.config.mjs` (Unknown)
 - 📄 `LICENSE` (Unknown)
-- 📄 `next-env.d.ts` (TypeScript)
-  - *Imports:* `./.next/dev/types/routes.d.ts`
 - 📄 `next.config.ts` (TypeScript)
   - *Imports:* `next`, `path`
 - 📄 `package.json` (JSON)
@@ -1008,7 +611,6 @@ This file maintains an up-to-date list of project files and structure.
 - 📄 `README.md` (Markdown)
 - 📄 `tsconfig.json` (JSON)
 - 📄 `tsconfig.scripts.json` (JSON)
-- 📄 `tsconfig.tsbuildinfo` (Unknown)
 
 ---
-Last updated: 2026-08-31T09:29:11.709Z
+Last updated: 2026-12-03T07:02:31.134Z

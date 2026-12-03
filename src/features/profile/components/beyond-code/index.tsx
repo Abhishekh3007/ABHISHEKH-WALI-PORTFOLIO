@@ -19,20 +19,21 @@ export function BeyondCode() {
         <p className="leading-relaxed text-muted-foreground">
           Through{" "}
           <a
-            href="https://www.instagram.com/storiesthroughlenses_30/"
+            href="https://www.instagram.com/abhi.pov_30/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-medium text-foreground underline-offset-4 hover:underline"
           >
-            Stories Through My Lenses
+            abhi.pov
           </a>
           , I explore nature, light, architecture, culture, spirituality, and
-          everyday moments through photography and short cinematic videos.
+          everyday moments through photography and short cinematic videos. The
+          page has almost 1 million views on Instagram.
         </p>
 
         <div className="screen-line-before screen-line-after -mx-4 px-4 py-5">
           <a
-            href="https://www.instagram.com/storiesthroughlenses_30/"
+            href="https://www.instagram.com/abhi.pov_30/"
             target="_blank"
             rel="noopener noreferrer"
             className="group/card flex items-start gap-4"
@@ -43,10 +44,10 @@ export function BeyondCode() {
 
             <div className="flex-1 space-y-1">
               <p className="leading-snug font-medium underline-offset-4 group-hover/card:underline">
-                Stories Through My Lenses
+                abhi.pov
               </p>
               <p className="font-mono text-sm text-muted-foreground">
-                @storiesthroughlenses_30
+                @abhi.pov_30
               </p>
               <p className="text-sm text-muted-foreground">
                 Nature · Light · Architecture · Culture · Everyday moments
@@ -58,12 +59,12 @@ export function BeyondCode() {
         </div>
 
         <a
-          href="https://www.instagram.com/storiesthroughlenses_30/"
+          href="https://www.instagram.com/abhi.pov_30/"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 font-mono text-sm text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
         >
-          Explore Stories Through My Lenses
+          Explore abhi.pov
           <ArrowUpRightIcon className="size-3.5" />
         </a>
       </PanelContent>

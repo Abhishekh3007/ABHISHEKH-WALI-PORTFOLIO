@@ -1,65 +1,113 @@
+"use client";
+
+import { MenuIcon, XIcon } from "lucide-react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
 
-import { DesktopNav } from "@/components/desktop-nav";
-import { NavItemGitHub } from "@/components/nav-item-github";
-import { MAIN_NAV } from "@/config/site";
-import { cn } from "@/lib/utils";
-
-import { SiteHeaderMark } from "./site-header-mark";
-import { SiteHeaderWrapper } from "./site-header-wrapper";
-import { ToggleTheme } from "./toggle-theme";
-
-const BrandContextMenu = dynamic(() =>
-  import("@/components/brand-context-menu").then((mod) => mod.BrandContextMenu)
-);
+import { BrandContextMenu } from "@/components/brand-context-menu";
+import { ToggleTheme } from "@/components/toggle-theme";
 
 const CommandMenu = dynamic(() =>
-  import("@/components/command-menu").then((mod) => mod.CommandMenu)
+  import("./command-menu").then((mod) => mod.CommandMenu)
 );
-
-const MobileNav = dynamic(() =>
-  import("@/components/mobile-nav").then((mod) => mod.MobileNav)
-);
+const links = [
+  { href: "projects", label: "Work" },
+  { href: "about", label: "About" },
+  { href: "experience", label: "Experience" },
+  { href: "beyond-code", label: "Off-screen" },
+  { href: "contact", label: "Contact" },
+];
 
 export function SiteHeader() {
+  const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("");
+  const menuButton = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries)
+          if (entry.isIntersecting) setActive(entry.target.id);
+      },
+      { rootMargin: "-15% 0px -55% 0px" }
+    );
+    links.forEach(({ href }) => {
+      const section = document.getElementById(href);
+      if (section) observer.observe(section);
+    });
+    return () => observer.disconnect();
+  }, []);
   return (
-    <SiteHeaderWrapper
-      className={cn(
-        "sticky top-0 z-50 max-w-screen overflow-x-hidden bg-background px-2 pt-2",
-        "data-[affix=true]:shadow-[0_0_16px_0_black]/8 dark:data-[affix=true]:shadow-[0_0_16px_0_black]",
-        "not-dark:data-[affix=true]:**:data-header-container:after:bg-border",
-        "transition-shadow duration-300"
-      )}
+    <header
+      className="portfolio-header"
+      onKeyDown={(event) => {
+        if (event.key === "Escape" && open) {
+          setOpen(false);
+          menuButton.current?.focus();
+        }
+      }}
     >
-      <div
-        className="screen-line-before screen-line-after mx-auto flex h-12 items-center justify-between gap-2 border-x border-edge px-2 after:z-1 after:transition-[background-color] sm:gap-4 md:max-w-3xl"
-        data-header-container
-      >
+      <div className="site-width header-inner">
         <BrandContextMenu>
           <Link
-            className="has-data-[visible=false]:pointer-events-none [&_svg]:h-8"
             href="/"
-            aria-label="Home"
+            className="identity"
+            aria-label="aw. Abhishek Wali Systems & perspectives — home"
           >
-            <SiteHeaderMark />
+            <span className="identity-mark" aria-hidden="true">
+              aw<span>.</span>
+            </span>
+            <span className="identity-caption">
+              Abhishek Wali
+              <br />
+              <span>Systems & perspectives</span>
+            </span>
           </Link>
         </BrandContextMenu>
-
-        <div className="flex-1" />
-
-        <DesktopNav items={MAIN_NAV} />
-
-        <div className="flex items-center *:first:mr-2">
+        <nav className="desktop-navigation" aria-label="Main navigation">
+          {links.map(({ href, label }) => (
+            <a
+              key={href}
+              href={`/#${href}`}
+              aria-current={active === href ? "location" : undefined}
+            >
+              {label}
+            </a>
+          ))}
+        </nav>
+        <div className="header-tools">
           <CommandMenu />
-          <NavItemGitHub />
-
-          <span className="mx-2 flex h-4 w-px bg-border" />
-
           <ToggleTheme />
-          <MobileNav className="sm:hidden" items={MAIN_NAV} />
+          <button
+            className="icon-button menu-toggle"
+            type="button"
+            ref={menuButton}
+            aria-label={open ? "Close navigation" : "Open navigation"}
+            aria-expanded={open}
+            aria-controls="mobile-navigation"
+            onClick={() => setOpen(!open)}
+          >
+            {open ? (
+              <XIcon size={20} aria-hidden="true" />
+            ) : (
+              <MenuIcon size={20} aria-hidden="true" />
+            )}
+          </button>
         </div>
       </div>
-    </SiteHeaderWrapper>
+      <nav
+        id="mobile-navigation"
+        className="mobile-navigation site-width"
+        aria-label="Mobile navigation"
+        hidden={!open}
+      >
+        {links.map(({ href, label }, index) => (
+          <a key={href} href={`/#${href}`} onClick={() => setOpen(false)}>
+            <span className="folio-label">0{index + 1}</span>
+            {label}
+          </a>
+        ))}
+      </nav>
+    </header>
   );
 }

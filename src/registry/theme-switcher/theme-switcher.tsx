@@ -4,7 +4,7 @@ import { MonitorIcon, MoonStarIcon, SunIcon } from "lucide-react";
 import { motion } from "motion/react";
 import { useTheme } from "next-themes";
 import type { JSX } from "react";
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
 
 import { cn } from "@/lib/utils";
 
@@ -60,14 +60,16 @@ const THEME_OPTIONS = [
   },
 ];
 
+const subscribeToMount = () => () => {};
+
 function ThemeSwitcher() {
   const { theme, setTheme } = useTheme();
 
-  const [isMounted, setIsMounted] = useState(false);
-
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
+  const isMounted = useSyncExternalStore(
+    subscribeToMount,
+    () => true,
+    () => false
+  );
 
   if (!isMounted) {
     return <div className="flex h-8 w-24" />;
@@ -81,6 +83,7 @@ function ThemeSwitcher() {
       transition={{ duration: 0.3 }}
       className="inline-flex items-center overflow-hidden rounded-full bg-white ring-1 ring-zinc-200 ring-inset dark:bg-zinc-950 dark:ring-zinc-700"
       role="radiogroup"
+      aria-label="Color theme"
     >
       {THEME_OPTIONS.map((option) => (
         <ThemeOption

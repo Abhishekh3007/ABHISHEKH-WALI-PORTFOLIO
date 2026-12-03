@@ -14,7 +14,7 @@ import {
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useTheme } from "next-themes";
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 
 import {
@@ -27,7 +27,6 @@ import {
   CommandSeparator,
 } from "@/components/ui/command";
 import { SOCIAL_LINKS } from "@/features/profile/data/social-links";
-import { useSound } from "@/hooks/use-sound";
 import { cn } from "@/lib/utils";
 import { copyText } from "@/utils/copy";
 
@@ -102,8 +101,6 @@ export function CommandMenu() {
 
   const [open, setOpen] = useState(false);
 
-  const playClick = useSound("/audio/ui-sounds/click.wav");
-
   useEffect(() => {
     const abortController = new AbortController();
     const { signal } = abortController;
@@ -153,15 +150,15 @@ export function CommandMenu() {
   const createThemeHandler = useCallback(
     (theme: "light" | "dark" | "system") => () => {
       setOpen(false);
-      playClick();
       setTheme(theme);
     },
-    [playClick, setTheme]
+    [setTheme]
   );
 
   return (
     <>
       <Button
+        aria-label="Search portfolio"
         variant="secondary"
         className="h-8 gap-1.5 rounded-full border bg-zinc-50 px-3.5 text-muted-foreground select-none hover:bg-zinc-50 dark:bg-zinc-900 dark:hover:bg-zinc-900"
         onClick={() => setOpen(true)}
@@ -193,7 +190,7 @@ export function CommandMenu() {
       </Button>
 
       <CommandDialog open={open} onOpenChange={setOpen}>
-        <CommandInput placeholder="Type a command or search..." />
+        <CommandInput placeholder="Search portfolio" />
 
         <CommandList className="min-h-80 supports-timeline-scroll:scroll-fade-y">
           <CommandEmpty>No results found.</CommandEmpty>

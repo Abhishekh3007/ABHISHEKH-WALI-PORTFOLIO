@@ -33,7 +33,7 @@ export const USER: User = {
 - **Mission:** Creating impactful software solutions.
 `,
   avatar: "/images/me.png", // updated to brand avatar
-  ogImage: "/images/og-image-light.png", // TODO_REPLACE_PROFILE_IMAGE
+  ogImage: "/og/portfolio",
   namePronunciationUrl: "",
   keywords: [
     "abhishek wali",

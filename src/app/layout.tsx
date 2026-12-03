@@ -1,4 +1,5 @@
 import "@/styles/globals.css";
+import "@/styles/portfolio.css";
 
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
@@ -18,8 +19,6 @@ function getWebSiteJsonLd(): WithContext<WebSite> {
     alternateName: [USER.username],
   };
 }
-
-// Trigger commit
 
 // Thanks @shadcn-ui, @tailwindcss
 const darkModeScript = String.raw`
@@ -114,7 +113,11 @@ export default function RootLayout({
          */}
         <Script src={`data:text/javascript;base64,${btoa(darkModeScript)}`} />
         {/* Explicit favicon links to ensure browsers pick up the icon */}
-        <link rel="icon" href="/images/brand/favicon.svg" type="image/svg+xml" />
+        <link
+          rel="icon"
+          href="/images/brand/favicon.svg"
+          type="image/svg+xml"
+        />
         <link rel="shortcut icon" href="/images/brand/favicon.svg" />
         <link rel="apple-touch-icon" href="/images/brand/favicon.svg" />
         <script
@@ -126,7 +129,9 @@ export default function RootLayout({
       </head>
 
       <body suppressHydrationWarning>
-        <Providers>{children}</Providers>
+        <Providers enableAnalytics={process.env.VERCEL === "1"}>
+          {children}
+        </Providers>
       </body>
     </html>
   );

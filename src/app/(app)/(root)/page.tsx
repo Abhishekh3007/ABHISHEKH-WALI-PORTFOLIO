@@ -1,94 +1,48 @@
-import dayjs from "dayjs";
-import type { ProfilePage as PageSchema, WithContext } from "schema-dts";
+import type { ProfilePage, WithContext } from "schema-dts";
 
-import { About } from "@/features/profile/components/about";
-import { Awards } from "@/features/profile/components/awards";
-import { BeyondCode } from "@/features/profile/components/beyond-code";
-import { Brand } from "@/features/profile/components/brand";
-import { Experiences } from "@/features/profile/components/experiences";
-import { GitHubContributions } from "@/features/profile/components/github-contributions";
-import { Overview } from "@/features/profile/components/overview";
-import { ProfileCover } from "@/features/profile/components/profile-cover";
-import { ProfileHeader } from "@/features/profile/components/profile-header";
-import { Projects } from "@/features/profile/components/projects";
-import { SocialLinks } from "@/features/profile/components/social-links";
-import { TeckStack } from "@/features/profile/components/teck-stack";
+import { SITE_INFO } from "@/config/site";
+import { About } from "@/features/profile/components/editorial/about";
+import { Activity } from "@/features/profile/components/editorial/activity";
+import { Career } from "@/features/profile/components/editorial/career";
+import { Contact } from "@/features/profile/components/editorial/contact";
+import { Hero } from "@/features/profile/components/editorial/hero";
+import { Milestones } from "@/features/profile/components/editorial/milestones";
+import { Photography } from "@/features/profile/components/editorial/photography";
+import { SelectedWork } from "@/features/profile/components/editorial/selected-work";
+import { SOCIAL_LINKS } from "@/features/profile/data/social-links";
 import { USER } from "@/features/profile/data/user";
-import { cn } from "@/lib/utils";
 
 export default function Page() {
+  const schema: WithContext<ProfilePage> = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    dateCreated: USER.dateCreated,
+    mainEntity: {
+      "@type": "Person",
+      name: USER.displayName,
+      identifier: USER.username,
+      image: new URL(USER.avatar, SITE_INFO.url).href,
+      url: SITE_INFO.url,
+      jobTitle: USER.jobTitle,
+      sameAs: SOCIAL_LINKS.map((link) => link.href),
+    },
+  };
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(getPageJsonLd()).replace(/</g, "\\u003c"),
+          __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
         }}
       />
-
-      <div className="mx-auto md:max-w-3xl">
-        <ProfileCover />
-        <ProfileHeader />
-        <Separator />
-
-        <Overview />
-        <Separator />
-
-        <SocialLinks />
-        <Separator />
-
-        <About />
-        <Separator />
-
-        <GitHubContributions />
-        <Separator />
-
-        <TeckStack />
-        <Separator />
-
-        <Experiences />
-        <Separator />
-
-        <Projects />
-        <Separator />
-
-        <BeyondCode />
-        <Separator />
-
-        <Awards />
-        <Separator />
-
-        <Brand />
-        <Separator />
-      </div>
+      <Hero />
+      <SelectedWork />
+      <About />
+      <Activity />
+      <Career />
+      <Photography />
+      <Milestones />
+      <Contact />
     </>
-  );
-}
-
-function getPageJsonLd(): WithContext<PageSchema> {
-  return {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    dateCreated: dayjs(USER.dateCreated).toISOString(),
-    dateModified: dayjs().toISOString(),
-    mainEntity: {
-      "@type": "Person",
-      name: USER.displayName,
-      identifier: USER.username,
-      image: USER.avatar,
-    },
-  };
-}
-
-function Separator({ className }: { className?: string }) {
-  return (
-    <div
-      className={cn(
-        "relative flex h-8 w-full border-x border-edge",
-        "before:absolute before:-left-[100vw] before:-z-1 before:h-8 before:w-[200vw]",
-        "before:bg-[repeating-linear-gradient(315deg,var(--pattern-foreground)_0,var(--pattern-foreground)_1px,transparent_0,transparent_50%)] before:bg-size-[10px_10px] before:[--pattern-foreground:var(--color-edge)]/56",
-        className
-      )}
-    />
   );
 }

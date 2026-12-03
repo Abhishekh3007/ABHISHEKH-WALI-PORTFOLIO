@@ -1,33 +1,34 @@
+import { ArrowUpIcon, ArrowUpRightIcon } from "lucide-react";
+
 import { SOURCE_CODE_GITHUB_URL } from "@/config/site";
+
+import { BrandContextMenu } from "./brand-context-menu";
 
 export function SiteFooter() {
   return (
-    <footer className="max-w-screen overflow-x-hidden px-2">
-      <div className="screen-line-before mx-auto border-x border-edge pt-4 md:max-w-3xl">
-        <p className="mb-1 px-4 text-center font-mono text-sm text-balance text-muted-foreground">
-          Inspired by tailwindcss.com & ui.shadcn.com
-        </p>
-
-        <p className="mb-4 px-4 text-center font-mono text-sm text-balance text-muted-foreground">
-          Built by a human. The source code is available on{" "}
-          <a
-            className="link"
-            href={SOURCE_CODE_GITHUB_URL}
-            target="_blank"
-            rel="noopener"
-          >
-            GitHub
-          </a>
-          .
-        </p>
-      </div>
-      <div className="pb-[env(safe-area-inset-bottom,0px)]">
-        <div className="flex h-2" />
+    <footer className="site-width portfolio-footer">
+      <BrandContextMenu>
+        <span className="footer-signature">
+          Abhishek Wali<span className="accent-text">.</span>
+        </span>
+      </BrandContextMenu>
+      <p className="folio-label">
+        Built with intention
+        <br />
+        Next.js · TypeScript · Tailwind CSS
+      </p>
+      <div>
+        <a
+          href={SOURCE_CODE_GITHUB_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Source code <ArrowUpRightIcon size={14} aria-hidden="true" />
+        </a>
+        <a href="#main-content">
+          Back to top <ArrowUpIcon size={14} aria-hidden="true" />
+        </a>
       </div>
     </footer>
   );
-}
-
-function Separator() {
-  return <div className="flex h-11 w-px bg-edge" />;
 }
